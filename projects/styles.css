@@ -1,0 +1,76 @@
+.container {
+  width: 350px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Base styling for form elements */
+input,
+select,
+textarea,
+button {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* First input field styled differently */
+input:first-of-type {
+  border-radius: 12px;
+  background-color: #eef7ff;
+}
+
+/* Focus state — exact selector order required */
+input:focus,
+textarea:focus {
+  border-color: blue;
+  outline: none;
+}
+
+/* Invalid state — exact selector order required */
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: red;
+}
+
+/* Valid state — exact selector order required */
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: green;
+}
+
+/* Radio group layout */
+.radio-group {
+  border: none;
+  margin-bottom: 12px;
+}
+
+/* Radio checked styles — border, background, shadow */
+.radio-group input[type="radio"]:checked {
+  border-color: blue;
+  background-color: lightblue;
+  box-shadow: 0 0 5px blue;
+}
+
+/* Change label text color when radio checked */
+.radio-group input[type="radio"]:checked + label {
+  color: blue;
+  font-weight: bold;
+}
+
+/* Button hover state */
+button:hover {
+  background-color: #444;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+** end of styles.css **
+
